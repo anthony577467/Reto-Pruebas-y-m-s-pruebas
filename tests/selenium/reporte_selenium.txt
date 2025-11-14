@@ -1,0 +1,29 @@
+REPORTE DE PRUEBAS AUTOMATIZADAS CON SELENIUM
+======================================================================
+
+Total de pruebas: 7
+Exitosas: 7
+Fallidas: 0
+Porcentaje de éxito: 100.0%
+
+1. [EXITOSO] Cargar página principal
+   Detalles: Título: Sistema de Gestión de Estudiantes
+
+2. [EXITOSO] Login exitoso
+   Detalles: Acceso concedido con credenciales válidas
+
+3. [EXITOSO] Registrar estudiante
+   Detalles: Estudiante 'Ana Martínez Test' registrado
+
+4. [EXITOSO] Validar lista de estudiantes
+   Detalles: Se encontraron 4 estudiantes
+
+5. [EXITOSO] Buscar estudiante
+   Detalles: Búsqueda realizada para: 'Ana'
+
+6. [EXITOSO] Validar campos obligatorios
+   Detalles: Validación HTML5 funcionando
+
+7. [EXITOSO] Eliminar estudiante
+   Detalles: Estudiante eliminado correctamente
+

@@ -1,0 +1,36 @@
+# Node modules
+node_modules/
+npm-debug.log
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Base de datos
+*.sqlite
+*.db
+
+# Archivos de configuración local
+.env
+.env.local
+
+# Reportes y archivos generados
+test-results/
+playwright-report/
+*.log
+security/*.html
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
